@@ -1,0 +1,4 @@
+project_id = "know-yourself"
+
+[functions.admin-api]
+verify_jwt = false
