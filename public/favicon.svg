@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Know Yourself compass">
+  <circle cx="32" cy="32" r="32" fill="#FFFFFF"/>
+  <circle cx="32" cy="32" r="29.5" fill="none" stroke="#0F172A" stroke-width="5"/>
+  <g fill="#EFB11D">
+    <path d="M32 7 L36.4 25.6 L49.7 14.3 L38.4 27.6 L57 32 L38.4 36.4 L49.7 49.7 L36.4 38.4 L32 57 L27.6 38.4 L14.3 49.7 L25.6 36.4 L7 32 L25.6 27.6 L14.3 14.3 L27.6 25.6 Z"/>
+  </g>
+  <g fill="none" stroke="#0F172A" stroke-linecap="round" stroke-width="2.5">
+    <path d="M32 7 V13"/>
+    <path d="M32 51 V57"/>
+    <path d="M7 32 H13"/>
+    <path d="M51 32 H57"/>
+  </g>
+  <path d="M10 54 L27.5 36.5 L54 10 L36.5 37.5 Z" fill="#E43D12"/>
+  <path d="M10 54 L27.5 36.5 L36.5 37.5 Z" fill="#C63212"/>
+  <path d="M54 10 L36.5 37.5 L27.5 36.5 Z" fill="#F05A35"/>
+  <circle cx="32" cy="32" r="5.5" fill="#FFFFFF" stroke="#E43D12" stroke-width="2.5"/>
+</svg>
